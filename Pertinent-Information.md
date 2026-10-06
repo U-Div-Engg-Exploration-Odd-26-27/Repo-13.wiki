@@ -52,34 +52,34 @@ We have studied and reviewed some DIY 3D printer models available online and con
 
 Components and Sub-components:
 |No.| Subsystem              | Main Components            | Sub-components |
-| 1 | Input & Control System | Arduino Mega               | USB cable,               SD card module,      LCD display,  control knob |
-| 2 | Motion System          | X-Y-Z motion mechanism     | Rails,                   belts,               pulleys,      lead screws,   linear bearings |
-| 3 | Motor System           | NEMA 17 stepper motors     | A4988 motor drivers,     couplers |
-| 4 | Extrusion System       | Extruder                   | Extruder gear,           filament holder,     PTFE tube |
-| 5 | Heating System         | Hotend                     | Heater cartridge,        thermistor,          heating block, nozzle,       cooling fan |
-| 6 | Build Platform         | Print bed                  | Springs,                 bed screws,          glass/PEI sheet |
-| 7 | Frame & Power System   | Frame and power supply     | Aluminium/acrylic frame, power switch,        wires,         connectors,   screws |
+| 1 | Input & Control System | Arduino Mega               | 1.USB cable,               2.SD card module,      3.LCD display,   4.control knob |
+| 2 | Motion System          | X-Y-Z motion mechanism     | 1.Rails,                   2.belts,               3.pulleys, 4.lead screws 5.linear bearings|
+| 3 | Motor System           | NEMA 17 stepper motors     | 1.A4988 motor drivers,     2.couplers |
+| 4 | Extrusion System       | Extruder                   | 1.Extruder gear,           2.filament holder,     3. PTFE tube |
+| 5 | Heating System         | Hotend                     | 1.Heater cartridge,        2.thermistor,          3.heating block, 4.nozzle,    5.coolingfan|  
+| 6 | Build Platform         | Print bed                  | 1.Springs,                 2.bed screws,          3.glass/PEI sheet |
+| 7 | Frame & Power System   | Frame and power supply     | 1.Aluminium/acrylic frame, 2.power switch,        3.wires,         4.connectors, 5.screws|
 
 5. HOW CAN WE ENSURE THAT THE INFORMATION COLLECTED IS RECENT, ACCURATE, AND RELIABLE?
 
-1.Use recent research papers and technical articles related to 3D printing.
+i. Use recent research papers and technical articles related to 3D printing.
 
-2.Refer to official manufacturer websites and datasheets for component specifications.
+ii. Refer to official manufacturer websites and datasheets for component specifications.
 
-3.Use trusted engineering websites and educational resources.
+iii. Use trusted engineering websites and educational resources.
 
-4.Check the publication date to avoid using outdated information.
+iv. Check the publication date to avoid using outdated information.
 
-5.Cross-check the information with two or more reliable sources.
+v. Cross-check the information with two or more reliable sources.
 
-6.Compare component specifications from different manufacturers.
+vi. Compare component specifications from different manufacturers.
 
-7.Avoid unreliable or unverified sources when collecting technical information.
+vii. Avoid unreliable or unverified sources when collecting technical information.
 
-8.Verify all important information before using it in the final design.
+viii. Verify all important information before using it in the final design.
 
-9.Use recent tutorials and demonstrations to understand the practical working of components.
+ix. Use recent tutorials and demonstrations to understand the practical working of components.
 
-10.Keep the collected information organized and updated throughout the project.
+x. Keep the collected information organized and updated throughout the project.
 
      
