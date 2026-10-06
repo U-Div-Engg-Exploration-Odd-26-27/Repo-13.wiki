@@ -1,4 +1,5 @@
 1).WHAT KIND OF INFORMATION SOURCE ARE TO BE SEARCHED?
+
 ANS:1.Books and engineering textbooks
     2.Research papers and technical journals
     3.Google scholar and google search
@@ -16,6 +17,7 @@ ANS:1.Books and engineering textbooks
     15.Practical demonstrations of 3D printers.
 
 2).WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
+
 ANS Several 3D printing solutions are already available in the marcket.The major existing solutions include;
      1. FDM 3D Printers:
                  Use thermoplastic filament such as PLA and ABS to build objects layer by layer.They are widely used because           
