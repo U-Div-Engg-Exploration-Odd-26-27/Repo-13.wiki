@@ -27,4 +27,23 @@ ANS Several 3D printing solutions are already available in the marcket.The major
        4.DIY 3D Printers: 
                  These are self built or modified  printers  made using easily  available components . They are useful for                                             learning,experimentation and low cost applications.
        5.Commercial 3D Printers
-                 Ready to use printers with advance features such as automatic bed leveling, heaqted beds and better printing accuracy.      
+                 Ready to use printers with advance features such as automatic bed leveling, heaqted beds and better printing accuracy. 
+
+3.**HAVE YOU SEEN ANY DIY MODELS RELATED TO THE PROJECT?**
+
+We have studied and reviewed some DIY 3D printer models available online and conducted research on their designs, mechanisms, and working principles. The relevant DIY models and references are listed below for further study and comparison.
+
+
+[DIY MODEL-1](https://youtu.be/MJ1cpBWJJIw?si=vq4G9lfvyKfa4jyI)
+
+[DIY MODEL-2](https://youtu.be/qub5chyIQ0s?si=MIsAqz1Pmb97HIik)
+
+[Creality](https://www.creality.com/blog/how-does-a-3d-printer-work?utm_source=chatgpt.com)
+
+[Ultimaker](https://ultimaker.com/learn/what-is-3d-printing/?utm_source=chatgpt.com)
+
+[Reprap](https://reprap.org/wiki/Build_a_RepRap?utm_source=chatgpt.com)
+
+[Digital citizen](https://www.digitalcitizen.life/how-to-build-a-3d-printer/?utm_source=chatgpt.com)
+
+     
