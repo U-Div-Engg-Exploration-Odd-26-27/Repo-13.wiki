@@ -36,9 +36,9 @@ ANS Several 3D printing solutions are already available in the marcket.The major
 We have studied and reviewed some DIY 3D printer models available online and conducted research on their designs, mechanisms, and working principles. The relevant DIY models and references are listed below for further study and comparison.
 
 
-[DIY MODEL-1](https://youtu.be/MJ1cpBWJJIw?si=vq4G9lfvyKfa4jyI)
+[DIY 3D printer-1](https://youtu.be/MJ1cpBWJJIw?si=vq4G9lfvyKfa4jyI)
 
-[DIY MODEL-2](https://youtu.be/qub5chyIQ0s?si=MIsAqz1Pmb97HIik)
+[DIY 3D printer-2](https://youtu.be/qub5chyIQ0s?si=MIsAqz1Pmb97HIik)
 
 [Creality](https://www.creality.com/blog/how-does-a-3d-printer-work)
 
