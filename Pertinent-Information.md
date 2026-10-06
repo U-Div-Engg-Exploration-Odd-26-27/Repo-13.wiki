@@ -60,4 +60,26 @@ Components and Sub-components:
 | 6 | Build Platform         | Print bed                  | Springs,                 bed screws,          glass/PEI sheet |
 | 7 | Frame & Power System   | Frame and power supply     | Aluminium/acrylic frame, power switch,        wires,         connectors,   screws |
 
+5. HOW CAN WE ENSURE THAT THE INFORMATION COLLECTED IS RECENT, ACCURATE, AND RELIABLE?
+
+1.Use recent research papers and technical articles related to 3D printing.
+
+2.Refer to official manufacturer websites and datasheets for component specifications.
+
+3.Use trusted engineering websites and educational resources.
+
+4.Check the publication date to avoid using outdated information.
+
+5.Cross-check the information with two or more reliable sources.
+
+6.Compare component specifications from different manufacturers.
+
+7.Avoid unreliable or unverified sources when collecting technical information.
+
+8.Verify all important information before using it in the final design.
+
+9.Use recent tutorials and demonstrations to understand the practical working of components.
+
+10.Keep the collected information organized and updated throughout the project.
+
      
