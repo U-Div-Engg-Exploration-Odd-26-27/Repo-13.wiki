@@ -1,1 +1,30 @@
-m
+1).WHAT KIND OF INFORMATION SOURCE ARE TO BE SEARCHED?
+ANS:1.Books and engineering textbooks
+    2.Research papers and technical journals
+    3.Google scholar and google search
+    4.Youtube tutorials and demonstrations videos
+    5.3D printer and manufacturing websites
+    6.Online articles and technical blogs
+    7.3D printer user manuals
+    8.Research  papers on FDM technology
+    9.Websites explaining printer components and working principles
+    10.Previous student projects and case studies
+    11.CAD design and modelling websites
+    12.Arduino and electronics tutorials
+    13.Material specifications and cost details
+    14.Expert device from faculty and engineers
+    15.Practical demonstrations of 3D printers.
+
+2).WHAT ARE THE EXISTING SOLUTIONS TO THE PROBLEM ?
+ANS Several 3D printing solutions are already available in the marcket.The major existing solutions include;
+     1. FDM 3D Printers:
+                 Use thermoplastic filament such as PLA and ABS to build objects layer by layer.They are widely used because           
+      they are affordable and easy to operate.
+     2.SLA/Resin 3D Printers:
+                 Use liquid resins and UV light to produce highly detailed and accurate objects.They are mainly used for                                                                           prototyes, models, and small components.
+      3.SLS 3D Printers:
+                 Use powdered materials and a laser to create complex 3D objects.They are commonly used for industrial        applications.
+       4.DIY 3D Printers: 
+                 These are self built or modified  printers  made using easily  available components . They are useful for                                             learning,experimentation and low cost applications.
+       5.Commercial 3D Printers
+                 Ready to use printers with advance features such as automatic bed leveling, heaqted beds and better printing accuracy.      
