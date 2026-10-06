@@ -48,4 +48,16 @@ We have studied and reviewed some DIY 3D printer models available online and con
 
 [Digital citizen](https://www.digitalcitizen.life/how-to-build-a-3d-printer/)
 
+4. WHAT COMPONENTS AND SUB-COMPONENTS ARE REQUIRED FOR THE PROPOSED 3D PRINTER?
+
+Components and Sub-components:
+|No.| Subsystem              | Main Components            | Sub-components |
+| 1 | Input & Control System | Arduino Mega               | USB cable,               SD card module,      LCD display,  control knob |
+| 2 | Motion System          | X-Y-Z motion mechanism     | Rails,                   belts,               pulleys,      lead screws,   linear bearings |
+| 3 | Motor System           | NEMA 17 stepper motors     | A4988 motor drivers,     couplers |
+| 4 | Extrusion System       | Extruder                   | Extruder gear,           filament holder,     PTFE tube |
+| 5 | Heating System         | Hotend                     | Heater cartridge,        thermistor,          heating block, nozzle,       cooling fan |
+| 6 | Build Platform         | Print bed                  | Springs,                 bed screws,          glass/PEI sheet |
+| 7 | Frame & Power System   | Frame and power supply     | Aluminium/acrylic frame, power switch,        wires,         connectors,   screws |
+
      
