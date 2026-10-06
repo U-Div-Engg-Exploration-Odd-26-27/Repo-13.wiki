@@ -40,12 +40,12 @@ We have studied and reviewed some DIY 3D printer models available online and con
 
 [DIY MODEL-2](https://youtu.be/qub5chyIQ0s?si=MIsAqz1Pmb97HIik)
 
-[Creality](https://www.creality.com/blog/how-does-a-3d-printer-work?utm_source=chatgpt.com)
+[Creality](https://www.creality.com/blog/how-does-a-3d-printer-work)
 
-[Ultimaker](https://ultimaker.com/learn/what-is-3d-printing/?utm_source=chatgpt.com)
+[Ultimaker](https://ultimaker.com/learn/what-is-3d-printing/)
 
-[Reprap](https://reprap.org/wiki/Build_a_RepRap?utm_source=chatgpt.com)
+[Reprap](https://reprap.org/wiki/Build_a_RepRap)
 
-[Digital citizen](https://www.digitalcitizen.life/how-to-build-a-3d-printer/?utm_source=chatgpt.com)
+[Digital citizen](https://www.digitalcitizen.life/how-to-build-a-3d-printer/)
 
      
