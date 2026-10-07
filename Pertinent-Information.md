@@ -108,3 +108,49 @@ x. Keep the collected information organized and updated throughout the project.
     . Uses two separate extruder /nozzle. 
     . Can print using different materials or colours.
     . Useful for multi-material printing. 
+
+### Observations from Local Market 
+- Different sizes and types of 3D
+  printers  are available.
+- PLA and ABS are commonly used as
+  printing materials.
+- Stepper motors are used for
+  controlled movement.
+- Frame,guide rods, belts,
+  extruder,hot end  and print bed 
+  are major components. 
+- Spare parts such as motors,
+ belts,rods and nozzles are available
+- Wooden or acrylic frames can be used 
+  for low cost 3D printers.
+### Observations from Online 
+   Market
+- Different types of 3D printers
+  such as Cartesian, CoreXY and
+  Delta available
+- Components are available at
+  different prices.
+- Stepper  motors , hot end , 
+  extruder , controller boards and
+  other parts are purchased online.
+- Product specifications and customer 
+  reviews help in selecting components.
+- Ready made 3D printers kits are also 
+  available.
+
+### Observations from College  
+    Laboratory
+- Existing 3D printers can be 
+  observed to understand their
+  working
+- The main parts include frame,
+  motors, guide rods, belts,
+  extruder , hot end, and print bed.
+- Filament is deposited and melted 
+  layer by layer to create the
+  object.
+- The printer is controlled using
+  a controller board and  software. 
+- The laboratory helps in 
+ understanding assembly, operation,
+ maintenance an safety.
