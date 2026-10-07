@@ -154,3 +154,22 @@ x. Keep the collected information organized and updated throughout the project.
 - The laboratory helps in 
  understanding assembly, operation,
  maintenance an safety.
+
+##Cost Estimation of Existing
+ Wooden 3D printer solutions
+1.Wooden Frame - 800-1500 rupee
+2.Stepper motors-1200-2000 rupees
+3.Controller Board- 800-500 rupees
+4.Hot end and nozzle-500-1000 rupees
+5.Extruder-300-700 rupees
+6.Belts and Pulleys-400-800 rupees
+7.Guide rolls/rails-600-1200 rupees
+8.Heated bed-700-200 rupees
+9.Power supply-600 - 1000rupees
+10.Limit switches and wiring-
+  200-400 rupees
+11.Screws,nuts and hardware -
+   300-600 rupees
+12.PLA filament-800 - 1200 rupees
+**Estimated Total Cost:
+  7200-13100 rupees
