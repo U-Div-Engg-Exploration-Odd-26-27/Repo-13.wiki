@@ -82,4 +82,13 @@ ix. Use recent tutorials and demonstrations to understand the practical working 
 
 x. Keep the collected information organized and updated throughout the project.
 
-     
+6.What direct solutions are available for the need statement?
+  >Need statement : ** "To develop a 3D printer that can melt filament through a heated nozzle and deposit it accurately layer by layer to create a 3D
+                      object." 
+   |SL. No. | Existing Solution | Brief Description | Main Principle |
+   | :---: | :--- | :--- | :--- | 
+   | **1** | **FDM 3D Printer** | Melts filament through a heated nozzle and prints layer by layer.| Filament Extrusion.|    
+   | **2** | **Cartesian 3D Printer** | Print head moves in X,Y and Z directions.| Cartesian motion.|
+   | **3** | **Direct-Drive 3D Printer** |Extruder directly pushes filament into the nozzle.| Direct extrusion.|
+   | **4** | **Bowden 3D Printer** | Filament is pushed through a tube to the nozzle.| Filament feeding.| 
+   | **5** | **Dual-Extruder 3D Printer** | Use two extruders to print with different materials or colours.| Multi-material extrusion.| 
