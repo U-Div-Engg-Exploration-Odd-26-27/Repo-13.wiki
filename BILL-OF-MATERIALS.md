@@ -2,8 +2,8 @@
 
  |sl.no.|Components| Quantity|Estimated Price (₹)|
 |-------|----------|-----------|--------------|
-|  1    |Arduino Mega 2560 |       1    |     |    600 |
-|   2   |RAMPS 1.4 Controller Board | 1     |      450 |
+|  1    |ESP-32 DEVKIT |       1    |     |    600 |
+|
 |3 |A4988 Motor Drivers | 4 | 400 |
 |4 | End Stop Switches| 3| 180|
 |5 |12V Power Supply |1 | 850|
